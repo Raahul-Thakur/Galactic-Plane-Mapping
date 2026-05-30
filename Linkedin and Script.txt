@@ -1,0 +1,24 @@
+LinkedIn: 
+
+Built a **Gaia DR3 Local Stellar Neighborhood Mapper** using Astropy, Astroquery, and Plotly to visualize high-quality stellar data in Galactic coordinates.
+
+Using 75,000 carefully filtered stars from European Space Agency’s Gaia DR3 catalog, I transformed celestial coordinates (RA/Dec + parallax) into a 3D Galactic frame, validated spatial structure using disk flatness metrics, and generated density maps, latitude distributions, and a Gaia color–magnitude diagram.
+
+The result: a scientifically consistent visualization of our **local Galactic disk and stellar neighborhood**, showing stellar concentration near the Galactic plane and clear stellar population structure.
+
+A small window into our corner of the Milky Way — built with Python, astronomy data, and curiosity. 🔭✨
+
+
+Script: 
+
+In this project, I wanted to explore what our local region of the Milky Way actually looks like using real astronomical data from the Gaia DR3 catalog released by the European Space Agency.
+
+I used Astroquery to directly query Gaia’s database and retrieved 75,000 high-quality stellar observations. To make sure the science was robust, I filtered stars using strict quality constraints like parallax signal-to-noise ratio, RUWE quality metrics, and observation reliability filters. This removed noisy measurements and gave me a clean stellar sample.
+
+Next, I converted each star’s parallax into distance in parsecs using the standard astronomical relation: distance equals 1000 divided by parallax in milliarcseconds. Combining that with right ascension and declination, I used Astropy’s coordinate transformation tools to move from celestial coordinates into Galactic coordinates — essentially placing stars into a 3D map relative to the plane of the Milky Way.
+
+From there, I generated multiple visualizations. The 3D stellar map shows the local stellar neighborhood. The top-view density map highlights how stars are distributed across our local Galactic plane. The side-view plot shows disk thickness and confirms that stars cluster strongly near the midplane of the Galaxy. The Galactic latitude histogram peaks near zero degrees, which is exactly what we expect for a disk galaxy. Finally, the Gaia color–magnitude diagram clearly reveals the main sequence and giant branch — strong evidence that the photometric and distance calculations are correct.
+
+One of my favorite parts was validating the structure quantitatively using a disk flatness ratio. After focusing on stars within ±150 parsecs of the Galactic plane, the sample showed a physically plausible flattened stellar disk.
+
+This project was a great intersection of astronomy, data science, and scientific visualization — turning raw catalog measurements into a meaningful map of our cosmic neighborhood.
